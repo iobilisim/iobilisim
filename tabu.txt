@@ -1,0 +1,211 @@
+İstanbul | Boğaz, Köprü, Metropol, Marmara, Yeditepe
+Kitap | Okumak, Sayfa, Yazar, Kütüphane, Roman
+Bilgisayar | Klavye, Mouse, Ekran, İnternet, Yazılım
+Telefon | Akıllı, Arama, Mesaj, Uygulama, Şarj
+Güneş | Yıldız, Isı, Işık, Sarı, Gezegen
+Ay | Gece, Uzay, Krater, Uydu, Dünya
+Okul | Öğrenci, Öğretmen, Ders, Sınıf, Karne
+Ekmek | Fırın, Un, Su, Yemek, Buğday
+Kahve | Fincan, Telve, Sıcak, Kafein, Çekirdek
+Çay | Bardak, Demlik, Şeker, İnce Belli, Rize
+Futbol | Top, Kale, Maç, Saha, Hakem
+Basketbol | Pota, Top, Smaç, File, Hava Atışı
+Voleybol | File, Servis, Smaç, Pasör, Saha
+Yüzme | Deniz, Havuz, Kulaç, Su, Mayo
+Bisiklet | Pedal, Tekerlek, Kask, Sürmek, Zincir
+Araba | Tekerlek, Motor, Direksiyon, Yol, Yakıt
+Uçak | Pilot, Kanat, Havaalanı, Uçmak, Hostes
+Tren | Ray, Gar, Lokomotif, Demir Yolu, Vagon
+Gemi | Deniz, Kaptan, Liman, Su, Yelken
+Kedi | Miyav, Pati, Tüy, Kuyruk, Mam
+Köpek | Hav hav, Sadık, Pati, Kemik, Tasma
+Kuş | Kanat, Uçmak, Gaga, Yuva, Kafes
+Aslan | Orman, Kral, Yele, Kükremek, Vahşi
+Zürafa | Boyun, Uzun, Afrika, Benekli, Memeli
+Fil | Hortum, Kulak, Büyük, Gri, Diş
+Tavşan | Havuç, Uzun Kulak, Zıplamak, Hızlı, Tarla
+Kaplumbağa | Kabuk, Yavaş, Yeşil, Hayvan, Tosbağa
+Arı | Bal, Çiçek, İğne, Kovan, Vız vız
+Kelebek | Kanat, Renkli, Tırtıl, Ömür, Uçmak
+Elma | Meyve, Kırmızı, Yeşil, Ağaç, Amasya
+Muz | Meyve, Sarı, Kabuk, Potasyum, Maymun
+Çilek | Kırmızı, Meyve, Yaz, Reçel, Bahçe
+Karpuz | Yaz, Meyve, Yeşil, Çekirdek, Diyarbakır
+Patates | Kızartma, Yemek, Sebze, Toprak, Püre
+Domates | Kırmızı, Sebze, Salata, Menemen, Sos
+Peynir | Süt, Kahvaltı, Beyaz, Zeytin, Kaşar
+Yumurta | Tavuk, Kahvaltı, Ak, Sarısı, Protein
+Balık | Deniz, Olta, Su, Akvaryum, Pullu
+Pizza | İtalyan, Hamur, Peynir, Dilim, Fırın
+Hamburger | Köfte, Ekmek, Fast food, Patates, Menü
+Makarna | İtalyan, Sos, Hamur, Haşlamak, Spagetti
+Dondurma | Soğuk, Yaz, Külah, Süt, Tatlı
+Çikolata | Kakao, Tatlı, Şeker, Bitter, Sütlü
+Su | İçecek, Sıvı, Şeffaf, Bardak, Susamak
+Süt | Tavuk, Beyaz, İnek, Kalsiyum, İçecek
+Meyve Suyu | İçecek, Vitamin, Bardak, Kahvaltı, Sıkma
+Ayran | Yoğurt, Tuzlu, İçecek, Milli, Yayık
+Gözlük | Göz, Cam, Çerçeve, Numara, Takmak
+Saat | Zaman, Kol, Dakika, Saniye, Akrep
+Cüzdan | Para, Kart, Deri, Çanta, Cep
+Çanta | Sırt, Taşımak, Okul, Eşya, Kol
+Şemsiye | Yağmur, Islanmak, Su, Korunmak, Katlanabilir
+Ayakkabı | Ayak, Bağcık, Topuk, Spor, Yürümek
+Ceket | Kıyafet, Kış, Üst, Düğme, Mont
+Pantolon | Kıyafet, Bacak, Kot, Kumaş, Kemer
+Gömlek | Yaka, Düğme, Kıyafet, Ütü, Kumaş
+Şapka | Baş, Takmak, Güneş, Bere, Aksesuar
+Eldiven | El, Kış, Soğuk, Parmak, Yün
+Atkı | Boyun, Kış, Yün, Soğuk, Aksesuar
+Yastık | Uyku, Baş, Yumuşak, Yatak, Kılıf
+Yorgan | Uyku, Yatak, Kış, Sıcak, Örtü
+Yatak | Uyku, Oda, Gece, Dinlenmek, Mobilya
+Ayna | Cam, Yansıma, Bakmak, Yüz, Görüntü
+Tarak | Saç, Düzeltmek, Fırça, Berber, Kel
+Diş Fırçası | Macun, Ağız, Temizlik, Sabah, Akşam
+Sabun | El, Temizlik, Su, Köpük, Kokulu
+Şampuan | Saç, Duş, Banyo, Köpük, Temizlik
+Havlu | Kurulanmak, Banyo, Deniz, Pamuklu, Islak
+Tencere | Yemek, Mutfak, Kapak, Pişirmek, Ocak
+Tava | Kızartma, Yumurta, Mutfak, Yağ, Ocak
+Bıçak | Kesmek, Keskin, Mutfak, Çatal, Kaşık
+Çatal | Yemek, Kaşık, Mutfak, Batırmak, Metal
+Kaşık | Yemek, Çorba, Mutfak, Çatal, Tatlı
+Bardak | Su, İçecek, Cam, Çay, Doldurmak
+Tabak | Yemek, Porselen, Mutfak, Kase, Servis
+Buzdolabı | Soğuk, Mutfak, Saklamak, Yemek, Beyaz Eşya
+Televizyon | Ekran, Kanal, Dizi, Kumanda, İzlemek
+Radyo | Müzik, Dinlemek, Ses, Frekans, Kanal
+Piyano | Enstrüman, Nota, Tuş, Siyah, Beyaz
+Gitar | Tel, Müzik, Enstrüman, Çalmak, Akustik
+Keman | Yay, Nota, Müzik, Enstrüman, Çene
+Davul | Tokmak, Ses, Ritim, Müzik, Enstrüman
+Şarkı | Müzik, Ses, Sanatçı, Dinlemek, Nota
+Resim | Boya, Fırça, Tuval, Ressam, Çizmek
+Sinema | Film, İzlemek, Mısır, Perde, Salon
+Tiyatro | Sahne, Oyuncu, Perde, Canlı, Oyun
+Dans | Müzik, Hareket, Ritim, Bale, Vals
+Oyun | Eğlence, Çocuk, Bilgisayar, Taş, Kart
+Okuma | Kitap, Sayfa, Göz, Harf, Kelime
+Yazma | Kalem, Kağıt, Defter, Harf, Cümle
+Matematik | Sayı, Rakam, İşlem, Toplama, Ders
+Türkçe | Dil, Dil Bilgisi, Kelime, Cümle, Edebiyat
+Tarih | Geçmiş, Savaş, Antlaşma, Eski, Zaman
+Coğrafya | Harita, Dünya, Ülke, Şehir, Dağ
+Fen Bilimleri | Deney, Laboratuvar, Doğa, Hücre, Madde
+İngilizce | Dil, Yabancı, Kelime, Konuşmak, Kurs
+Resim Dersi | Boya, Fırça, Çizim, Kağıt, Renk
+Müzik Dersi | Şarkı, Nota, Enstrüman, Söylemek, Flüt
+Beden Eğitimi | Spor, Koşmak, Egzersiz, Hareket, Top
+Bahçe | Ağaç, Çiçek, Doğa, Toprak, Yeşil
+Orman | Ağaç, Yeşil, Vahşi Hayvan, Doğa, Oksijen
+Dağ | Zirve, Yüksek, Tırmanmak, Kar, Tepe
+Deniz | Su, Tuzlu, Balık, Mavi, Dalga
+Göl | Su, Tatlı, Çevrili, Kara, Durgun
+Nehir | Akarsu, Su, Uzun, Akmak, Dere
+Ada | Deniz, Kara, Su, Etrafı Çevrili, Kıbrıs
+Kıta | Dünya, Kara, Avrupa, Asya, Okyanus
+Ülke | Bayrak, Sınır, Millet, Devlet, Başkent
+Şehir | Kent, Bina, Kalabalık, Trafik, Nüfus
+Köy | Doğa, Tarla, Hayvan, Küçük, Muhtar
+Bayrak | Ülke, Sembol, Ay Yıldız, Kırmızı, Milli
+Para | Cüzdan, Kağıt, Demir, Satın Almak, Ekonomi
+Banka | Para, Kredi, Hesap, Kart, Gişe
+Market | Alışveriş, Gıda, Reyon, Sepet, Kasa
+Mağaza | Alışveriş, Kıyafet, Satıcı, Müşteri, Vitrin
+Hastan | Doktor, Hasta, İlaç, Hemşire, Sağlık
+Eczane | İlaç, Reçete, Hasta, Sağlık, E harfi
+Doktor | Hastane, Beyaz Önlük, Muayene, İlaç, Sağlık
+Hemşire | Hastane, İğne, Doktor, Yardımcı, Sağlık
+Polis | Karakol, Güvenlik, Üniforma, Suçlu, Trafik
+İtfaiye | Yangın, Su, Kırmızı, Hortum, Merdiven
+Postacı | Mektup, Paket, Adres, Dağıtmak, Kargo
+Pilot | Uçak, Gökyüzü, Uçmak, Kokpit, Hava Yolu
+Kaptan | Gemi, Deniz, Dümende, Su, Liman
+Şoför | Araba, Otobüs, Sürmek, Yol, Direksiyon
+Garson | Restoran, Yemek, Servis, Sipariş, Menü
+Aşçı | Yemek, Mutfak, Restoran, Pişirmek, Önlük
+Berber | Saç, Makas, Sakal, Tıraş, Koltuk
+Terzi | Kıyafet, Dikmek, İğne, İplik, Kumaş
+Mimar | Bina, Proje, Çizim, İnşaat, Plan
+Mühendis | Teknik, Makine, İnşaat, Yazılım, Hesap
+Avukat | Adliye, Mahkeme, Savunma, Kanun, Hak
+Hakim | Mahkeme, Karar, Adliye, Tokmak, Cübbe
+Öğretmen | Okul, Öğrenci, Sınıf, Ders, Tahta
+Öğrenci | Okul, Ders, Kitap, Sınav, Sınıf
+Anne | Kadın, Ebeveyn, Çocuk, Aile, Şefkat
+Baba | Erkek, Ebeveyn, Çocuk, Aile, Koruyucu
+Kardeş | Aile, Abla, Abi, Küçük, Büyük
+Dede | Yaşlı, Büyükbaba, Aile, Torun, Emekli
+Nene | Yaşlı, Büyükanne, Aile, Torun, Tonton
+Bebek | Küçük, Emzik, Ağlamak, Süt, Uyku
+Arkadaş | Dost, Güven, Oyun, Okul, Beraber
+Komşu | Ev, Yan, Bina, Misafir, Kapı
+Tatil | Yaz, Deniz, Dinlenmek, Seyahat, Otel
+Yaz | Sıcak, Güneş, Deniz, Tatil, Haziran
+Kış | Soğuk, Kar, Soğuk, Ocak, Mont
+İlkbahar | Çiçek, Yeşil, Doğa, Canlanma, Mart
+Sonbahar | Yaprak, Yağmur, Rüzgar, Eylül, Sarı
+Yağmur | Su, Bulut, Islanmak, Şemsiye, Hava
+Kar | Beyaz, Soğuk, Kış, Kartopu, Buz
+Rüzgar | Hava, Esinti, Fırtına, Yaprak, Uçurtma
+Şimşek | Gökyüzü, Işık, Gök Gürültüsü, Bulut, Çakmak
+Bulut | Gökyüzü, Beyaz, Gri, Yağmur, Hava
+Gökkuşağı | Renk, Yağmur, Güneş, Yedi, Gökyüzü
+Yıldız | Gece, Parlak, Uzay, Gökyüzü, Samanyolu
+Dünya | Gezegen, Yaşam, Uzay, Yuvarlak, Mavi
+Ay | Gece, Uydu, Dünya, Gökyüzü, Işık
+Güneş | Isı, Işık, Gündüz, Yıldız, Sarı
+Uzay | Roket, Astronot, Yıldız, Boşluk, Karanlık
+Roket | Uzay, Fırlatmak, Astronot, Ay, Gitmek
+Astronot | Uzay, Kıyafet, Kask, Ay, Roket
+Uçurtma | İp, Rüzgar, Gökyüzü, Uçmak, Kağıt
+Balon | Hava, Renkli, Şişirmek, Uçan, Çocuk
+Top | Futbol, Yuvarlak, Oyun, Zıplamak, Basketbol
+Bebek | Oyuncak, Kız, Çocuk, Evcilik, Emzik
+Araba | Oyuncak, Sürmek, Tekerlek, Yarış, Erkek
+Bisiklet | Pedal, İki Tekerlek, Kask, Sürmek, Karne
+Paten | Ayak, Tekerlek, Kaymak, Denge, Sürmek
+Kaykay | Tahta, Tekerlek, Kaymak, Denge, Genç
+Mıknatıs | Çekmek, Metal, Demir, Kutup, Magnet
+Pusula | Yön, Kuzey, Güney, Harita, Navigasyon
+Harita | Yer, Ülke, Şehir, Kağıt, Konum
+Sözlük | Kelime, Anlam, Alfabe, Kitap, Bakmak
+Ansiklopedi | Bilgi, Kitap, Cilt, Alfabe, Araştırma
+Gazete | Haber, Kağıt, Günlük, Yazı, Okumak
+Dergi | Haftalık, Kapak, Fotoğraf, Sayfa, Okumak
+Mektup | Zarf, Postacı, Yazı, Haber, Pul
+Kalem | Yazı, Defter, Silgi, Uç, Kurşun
+Defter | Kağıt, Yazı, Okul, Not, Çizgili
+Silgi | Silmek, Yanlış, Kalem, Defter, Hata
+Cetvel | Ölçmek, Çizgi, Düz, Sayı, Matematik
+Boya | Renk, Resim, Fırça, Kırmızı, Mavi
+Fırça | Resim, Boya, Saç, Temizlik, Diş
+Makas | Kesmek, El işi, Kağıt, Keskin, Berber
+Yapıştırıcı | Kağıt, Birleştirmek, Bant, Sıvı, Uhu
+Kumanda | Televizyon, Tuş, Değiştirmek, Kanal, Cihaz
+Telefon | Arama, Ses, Konuşmak, Akıllı, Mesaj
+Kamera | Fotoğraf, Video, Çekmek, Kayıt, Lens
+Fotoğraf | Resim, Çekmek, Albüm, Hatıra, Makine
+Lamba | Işık, Karanlık, Elektrik, Ampul, Masa
+Mum | Ateş, Işık, Erimek, Doğum günü, Pasta
+Ateş | Sıcak, Yakmak, Çakmak, Duman, Odun
+Su | Sıvı, İçecek, Şeffaf, Bardak, Hayat
+Hava | Nefes, Oksijen, Gökyüzü, Rüzgar, Gaz
+Toprak | Bitki, Çiçek, Kahverengi, Yer, Bahçe
+Gök Gürültüsü | Şimşek, Ses, Yağmur, Hava, Korku
+Deprem | Sarsıntı, Yer, Fay hattı, Doğal Afet, Yıkım
+Sel | Su, Yağmur, Taşkın, Doğal Afet, Nehir
+Fırtına | Rüzgar, Güçlü, Hava, Deniz, Yağmur
+Volkan | Yanardağ, Lav, Ateş, Patlama, Dağ
+Orman Yangını | Ağaç, Yeşil, Ateş, Duman, İtfaiye
+Kütüphane | Kitap, Sessiz, Okumak, Raf, Çalışmak
+Müze | Tarih, Eser, Sergi, Gezmek, Sanat
+Park | Oyun, Bahçe, Kaydırak, Salıncak, Yeşil
+Hayvanat Bahçesi | Hayvan, Kafes, Gezmek, Aslan, Fil
+Sinema | Film, Patlamış Mısır, İzlemek, Perde, Beyaz Perde
+Havalimanı | Uçak, Yolcu, Bilet, Pasaport, Uçuş
+Otogar | Otobüs, Yolcu, Seyahat, Bilet, Peron
+İskele | Gemi, Vapur, Deniz, Beklemek, Liman
+Köprü | Yol, Deniz, Karşı, Boğaz, Geçmek
+Tünel | Dağ, Alt, Yol, Karanlık, Geçit
